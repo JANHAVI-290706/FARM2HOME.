@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost:5000/api/cart/add
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"productId\": \"2\",\r
+
+    \  \"name\": \"Organic Carrots\",\r
+
+    \  \"price\": 60,\r
+
+    \  \"unit\": \"kg\",\r
+
+    \  \"quantity\": 2\r
+
+    }"
+order: 1000
